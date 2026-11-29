@@ -53,6 +53,8 @@
 
 ## 決策與異動紀錄
 
+- 2026-11-29（Asia/Taipei）— 依老師要求，投影片下載頁更新為 JianBauDau Player 1.0.8（`ndhuccc/IDL115` 的 `player-v1.0.8`），同時提供免安裝版與安裝版；同步 `scripts/build_docs.py`、`slides/FORMATS.md` 與異動紀錄。兩個公開下載均已實際下載並核對 SHA-256；本機網站建置及產出的下載連結檢查通過。執行檔來源與測試紀錄見 Release 的 `build-report.json`。`doctor.py` 另回報既有的 ❌：`lec05-kp03-polyhedral-codes.jbd.json` 的 Frame `frame-codes` 沒有對應的 step，與本次無關，未處理。
+
 - 2026-11-24 15:24（Asia/Taipei）— 更新第 7 週 KP04〈ROC 曲線與 AUC〉中文簡報（`slides/lec07-kp04-roc-auc.jbd.json`）為 `infographic-maker` + `infographic-highlight-voiceover` 修訂版（v2）：5 頁、50 步（49 步 EdgeTTS 配音、38 個琥珀高光框），依審閱意見補強公式與算例並修正版面與語速。檔名與既有連結不變。
 
 - 2026-11-24 14:17（Asia/Taipei） 更新 KP05〈可分離性分數〉基礎配音簡報，涵蓋 C01–C08，共 10 頁、91 段旁白。學生可從 KP05 講義開啟配音版，或從投影片下載頁取得原生檔。
