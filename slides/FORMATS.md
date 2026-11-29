@@ -44,8 +44,8 @@
 
 網站的投影片下載頁附 JianBauDau 播放器(Windows 執行檔)的下載連結:
 
-- [1.0.8 免安裝版](https://github.com/ndhuccc/IDL115/releases/download/player-v1.0.8/JianBauDau-Player-1.0.8.exe)
-- [1.0.8 安裝版](https://github.com/ndhuccc/IDL115/releases/download/player-v1.0.8/JianBauDau-Player-Setup-1.0.8.exe)
+- [1.0.9 免安裝版](https://github.com/ndhuccc/IDL115/releases/download/player-v1.0.9/JianBauDau-Player-1.0.9.exe)
+- [1.0.9 安裝版](https://github.com/ndhuccc/IDL115/releases/download/player-v1.0.9/JianBauDau-Player-Setup-1.0.9.exe)
 
 換新版時,同步修改 `scripts/build_docs.py` 的 `PLAYER_URL`、`PLAYER_SETUP_URL` 與下載頁顯示版本。
 

@@ -53,6 +53,8 @@
 
 ## 決策與異動紀錄
 
+- 2026-11-30（Asia/Taipei）— 依老師要求，投影片下載頁更新為 JianBauDau Player 1.0.9（`ndhuccc/IDL115` 的 `player-v1.0.9`），同時提供免安裝版與安裝版；同步 `scripts/build_docs.py`、`slides/FORMATS.md` 與異動紀錄。公開下載已實際下載並核對 SHA-256；本機網站建置及產出的下載連結檢查通過。執行檔來源與測試紀錄見 Release 的 `build-report.json`。`doctor.py` 仍回報既有的 ❌：`lec05-kp03-polyhedral-codes.jbd.json` 的 Frame `frame-codes` 沒有對應的 step，與本次無關，未處理。
+
 - 2026-11-29 — 更新 `assignment-quiz` 技能，出題時可選每人 3 題簡答（`labtube.quiz.v1`）或每人 10 題單選（`labtube.quiz.v2`）。單選方案提供 Bloom 層次、錯誤選項設計、正解核對與自動評分流程。兩種題檔均已用示例驗證，LabTube 相關測試 124 項通過。
 
 - 2026-11-29（Asia/Taipei）— 依老師要求，投影片下載頁更新為 JianBauDau Player 1.0.8（`ndhuccc/IDL115` 的 `player-v1.0.8`），同時提供免安裝版與安裝版；同步 `scripts/build_docs.py`、`slides/FORMATS.md` 與異動紀錄。兩個公開下載均已實際下載並核對 SHA-256；本機網站建置及產出的下載連結檢查通過。執行檔來源與測試紀錄見 Release 的 `build-report.json`。`doctor.py` 另回報既有的 ❌：`lec05-kp03-polyhedral-codes.jbd.json` 的 Frame `frame-codes` 沒有對應的 step，與本次無關，未處理。
