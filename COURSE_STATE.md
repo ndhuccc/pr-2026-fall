@@ -53,6 +53,8 @@
 
 ## 決策與異動紀錄
 
+- 2026-12-05（Asia/Taipei）— 依老師要求，投影片下載頁更新為 JianBauDau Player 1.0.10（`ndhuccc/IDL115` 的 `player-v1.0.10`，新增 Tab／Shift+Tab 換頁），同時提供免安裝版與安裝版；同步 `scripts/build_docs.py`、`slides/FORMATS.md` 與異動紀錄。執行檔來源與測試紀錄見 Release 的 `build-report.json`。
+
 - 2026-12-05（Asia/Taipei）— 依教師確認，將看板的 17 份繁中簡報同步至課程網站。涵蓋 KP01–KP07、KP13、KP15、KP16、KP18–KP20、KP23–KP26。維持既有網址，保留 1,424 段旁白與高光設定。為符合播放檔檢查，將過短的切換時間調為 180 毫秒，並移除 KP02、KP03 各一個未使用的外層取景框。
 
 - 2026-11-30（Asia/Taipei）— 依老師要求，投影片下載頁更新為 JianBauDau Player 1.0.9（`ndhuccc/IDL115` 的 `player-v1.0.9`），同時提供免安裝版與安裝版；同步 `scripts/build_docs.py`、`slides/FORMATS.md` 與異動紀錄。公開下載已實際下載並核對 SHA-256；本機網站建置及產出的下載連結檢查通過。執行檔來源與測試紀錄見 Release 的 `build-report.json`。`doctor.py` 仍回報既有的 ❌：`lec05-kp03-polyhedral-codes.jbd.json` 的 Frame `frame-codes` 沒有對應的 step，與本次無關，未處理。
