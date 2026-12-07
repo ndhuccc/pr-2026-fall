@@ -53,6 +53,7 @@
 
 ## 決策與異動紀錄
 
+- 2026-12-07（Asia/Taipei）— 依老師授權，將 KP26 繁中簡報 `slides/lec05-kp26-imbalance.jbd.json` 換成新版 v2（來源：Google Drive `Works/PR115/w6/PR115-W06-KP26-imbalance-v2.jbd.json`，12,718,012 bytes，sha256 開頭 823E9EF0）。沿用原檔名與網址；其他 KP、英文版均未動。為通過 `check_slides.py`，照前例做最小修正：移除未使用的外層取景框 `frame-u01`（`scene-u01` 改為根場景，步驟不變），48 個 0 毫秒切換時間調為 180 毫秒；其餘內容與來源逐欄比對一致（重新序列化後檔案 12,673,478 bytes，sha256 開頭 181B3ABD）。本機 build_docs + mkdocs build 通過（僅既有的漫畫 REPORT 連結警告）。
 - 2026-12-07（Asia/Taipei）— 依老師授權，將第 6 週 KP13–KP26 共 14 份繁中簡報換成 12/07 上 Cardlet 看板 X7K6D9 的最新版（來源：Google Drive `Works/PR115/w6/`，KP26 取 `KP26 附件/` 內 12,508,250 bytes 版）。沿用既有檔名 `slides/lec05-kpNN-*.jbd.json`，網址與連結不變；英文版未動。為通過 `check_slides.py`，照 12/05 先例做最小修正：13 份移除未使用的外層取景框 `frame-u01`（子場景改為根場景，步驟不變；KP25 無此問題）；KP14/15/19/20/22/23/24/25 共 706 個過短切換時間（0 或 110 毫秒）調為 180 毫秒。KP13、KP25 的「疑似學號」警告為內嵌音檔與 base64 的雜湊片段，不是個資。本機 build_docs + mkdocs build 通過。
 
 - 2026-12-05（Asia/Taipei）— 依老師要求，投影片下載頁更新為 JianBauDau Player 1.0.11（`ndhuccc/IDL115` 的 `player-v1.0.11`，修正 1.0.10 的 Tab／Shift+Tab 換頁，同一畫面的多個步驟算一頁），同時提供免安裝版與安裝版；同步 `scripts/build_docs.py`、`slides/FORMATS.md` 與異動紀錄。公開下載已實際下載並核對 SHA-256；本機網站建置及產出的下載連結檢查通過。執行檔來源與測試紀錄見 Release 的 `build-report.json`。
