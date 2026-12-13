@@ -319,7 +319,7 @@ When each frame is judged independently, the system never uses the knowledge tha
 The next lecture writes the whole-sequence decision as one Bayes rule.
 You will see that the number of candidate label sequences is $M^N$.
 
-- 前一單元：[KP11 內容檢索與相關性回饋](lec11-kp11-retrieval-feedback.md)（Previous unit: content-based retrieval and relevance feedback）。
+- 前一單元：[KP08 內容檢索與相關性回饋](lec11-kp08-retrieval-feedback.md)（Previous unit: content-based retrieval and relevance feedback）。
 - 下一單元：[KP02 序列的貝氏分類器](lec12-kp02-sequence-bayes.md)（Next unit: the Bayes classifier for sequences）。
 - 來源：[Context-Dependent Classification §9.1](https://ndhuccc.github.io/CCC-LNS/PR_115/Ch09-context-dependent-classification/index.html)，讀取日期 2026-11-13（Source accessed 2026-11-13）。
 - 書目：Theodoridis and Koutroumbas, *Pattern Recognition*, 4th ed., 2008；見[參考資料](../references/README.md)（See the bibliography）。

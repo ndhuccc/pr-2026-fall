@@ -137,10 +137,7 @@ nav:
           - KP05 DTW：語音的問題設定與特徵: lectures/lec11-kp05-dtw-setup.md
           - KP06 DTW 的限制條件: lectures/lec11-kp06-dtw-constraints.md
           - KP07 互相關樣板匹配: lectures/lec11-kp07-cross-correlation.md
-          - KP08 相關匹配的計算加速: lectures/lec11-kp08-correlation-speedup.md
-          - KP09 可變形樣板：內部與外部能量: lectures/lec11-kp09-deformable-energy.md
-          - KP10 可變形樣板的三要素與公式: lectures/lec11-kp10-deformable-formulas.md
-          - KP11 內容檢索與相關性回饋: lectures/lec11-kp11-retrieval-feedback.md
+          - KP08 內容檢索與相關性回饋: lectures/lec11-kp08-retrieval-feedback.md
       - 第 12 週 Week 12:
           - KP01 相鄰觀測的相依: lectures/lec12-kp01-context.md
           - KP02 序列的貝氏分類器: lectures/lec12-kp02-sequence-bayes.md

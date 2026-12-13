@@ -1,10 +1,10 @@
-# Lecture 11 · KP11：讓使用者教系統「像什麼」（Letting the user teach the system what "similar" means）
+# Lecture 11 · KP08：讓使用者教系統「像什麼」（Letting the user teach the system what "similar" means）
 
 > 程度：研究生（grad）／Level: Graduate (grad)
 >
-> 第 11 週（2026-11-16）｜Template Matching · KP11
+> 第 11 週（2026-11-16）｜Template Matching · KP08
 >
-> Week 11 (2026-11-16) | Template Matching · KP11
+> Week 11 (2026-11-16) | Template Matching · KP08
 
 ## 學習目標（Learning objectives）
 
@@ -13,7 +13,7 @@
 - 比較簡單、主動學習與混合三種樣本選擇策略的取捨（Compare the trade-offs of the simple, active-learning, and hybrid sample-selection strategies）。
 - 用精確率判斷一次檢索的好壞（Judge a retrieval with precision）。
 
-## KP11：內容檢索與相關性回饋（Content-based retrieval and relevance feedback）
+## KP08：內容檢索與相關性回饋（Content-based retrieval and relevance feedback）
 
 **一句話重點**：內容檢索用顏色、紋理、形狀等低階特徵與距離找相似，但低階特徵和人的語意之間有鴻溝。相關性回饋讓使用者在少數幾輪裡標註「相關或不相關」，由分類器學會使用者心中的概念。
 
@@ -47,9 +47,9 @@ You tell them "this one is right, that one is wrong", and they gradually underst
 This analogy shows "teaching while looking".
 It does not say how the system uses your answers or which items to show you first, which the next two sections address.
 
-**先備自測**：確認你記得 KP01 的歐氏距離，以及 KP10 的 MAP 與分類的基本概念。
+**先備自測**：確認你記得 KP01 的歐氏距離，以及 MAP 與分類的基本概念。
 
-**Prerequisite check**: Make sure you remember the Euclidean distance of KP01 and the basics of MAP and classification from KP10.
+**Prerequisite check**: Make sure you remember the Euclidean distance of KP01 and the basics of MAP and classification.
 
 - $\sqrt{1+4+0}=\sqrt5\approx2.236$（$\sqrt{1+4+0}=\sqrt5\approx2.236$）。
 - 分類器對一個樣本給出一個分數，分數正負表示偏哪一邊（A classifier gives each sample a score whose sign says which side it leans toward）。
@@ -192,21 +192,21 @@ Of the $300$ databases, active learning's accuracy is higher than the simple str
 But $7.5$ of the images picked by the simple strategy are relevant, so the user sees many truly relevant results early.
 The hybrid strategy lies between the two.
 
-![三種策略的準確率增益（Accuracy gain of the three strategies）](../assets/figures/lec11-kp11-retrieval-feedback-f1-gain.png)
+![三種策略的準確率增益（Accuracy gain of the three strategies）](../assets/figures/lec11-kp08-retrieval-feedback-f1-gain.png)
 
-圖說 `lec11-kp11-retrieval-feedback-f1-gain`：三根長條是單輪回饋後的準確率增益（百分點），細線是標準誤。主動學習（藍）最高，約 $5.0$；混合（綠）約 $3.4$；簡單（橘）最低，約 $2.5$。〔功能：2〕
+圖說 `lec11-kp08-retrieval-feedback-f1-gain`：三根長條是單輪回饋後的準確率增益（百分點），細線是標準誤。主動學習（藍）最高，約 $5.0$；混合（綠）約 $3.4$；簡單（橘）最低，約 $2.5$。〔功能：2〕
 
-Figure `lec11-kp11-retrieval-feedback-f1-gain`: The three bars are the accuracy gain after one round of feedback (percentage points), with error bars showing the standard error. Active (blue) is highest at about $5.0$; hybrid (green) is about $3.4$; simple (orange) is lowest at about $2.5$. [Function: 2]
+Figure `lec11-kp08-retrieval-feedback-f1-gain`: The three bars are the accuracy gain after one round of feedback (percentage points), with error bars showing the standard error. Active (blue) is highest at about $5.0$; hybrid (green) is about $3.4$; simple (orange) is lowest at about $2.5$. [Function: 2]
 
 為什麼會這樣？看一個資料庫的幾何。
 
 Why does this happen? Look at the geometry of one database.
 
-![兩種策略挑出的樣本（Samples picked by two strategies）](../assets/figures/lec11-kp11-retrieval-feedback-f2-selection.png)
+![兩種策略挑出的樣本（Samples picked by two strategies）](../assets/figures/lec11-kp08-retrieval-feedback-f2-selection.png)
 
-圖說 `lec11-kp11-retrieval-feedback-f2-selection`：淺藍點是相關、灰點是不相關，黑線是起始分類器的決策邊界 $g=0$，三角形是最初標註的 $8$ 張（綠為相關、紅為不相關）。橘色圓圈是簡單策略挑的 $10$ 張，擠在右上方、離邊界很遠；藍色方塊是主動學習挑的 $10$ 張，沿著黑線排開。這個資料庫中橘圈有 $8$ 張相關，藍方塊只有 $3$ 張相關。〔功能：1、3〕
+圖說 `lec11-kp08-retrieval-feedback-f2-selection`：淺藍點是相關、灰點是不相關，黑線是起始分類器的決策邊界 $g=0$，三角形是最初標註的 $8$ 張（綠為相關、紅為不相關）。橘色圓圈是簡單策略挑的 $10$ 張，擠在右上方、離邊界很遠；藍色方塊是主動學習挑的 $10$ 張，沿著黑線排開。這個資料庫中橘圈有 $8$ 張相關，藍方塊只有 $3$ 張相關。〔功能：1、3〕
 
-Figure `lec11-kp11-retrieval-feedback-f2-selection`: Light-blue dots are relevant and gray dots irrelevant; the black line is the initial classifier's decision boundary $g=0$, and the triangles are the $8$ initially labeled images (green relevant, red irrelevant). The orange circles are the $10$ picked by the simple strategy, bunched in the upper right far from the boundary; the blue squares are the $10$ picked by active learning, lined up along the black line. In this database $8$ of the orange circles are relevant and only $3$ of the blue squares. [Function: 1, 3]
+Figure `lec11-kp08-retrieval-feedback-f2-selection`: Light-blue dots are relevant and gray dots irrelevant; the black line is the initial classifier's decision boundary $g=0$, and the triangles are the $8$ initially labeled images (green relevant, red irrelevant). The orange circles are the $10$ picked by the simple strategy, bunched in the upper right far from the boundary; the blue squares are the $10$ picked by active learning, lined up along the black line. In this database $8$ of the orange circles are relevant and only $3$ of the blue squares. [Function: 1, 3]
 
 橘色圓圈離邊界平均 $|g|\approx2.4$，分類器本來就判成相關，標了也不會改變邊界。
 藍色方塊離邊界平均 $|g|\approx0.017$，正是分類器最拿不準的地方，標註後邊界被移到正確的位置。
@@ -368,7 +368,7 @@ The user sees few relevant results in the first rounds and may lose patience, wh
 
 Next week moves to context-dependent classification, starting with Markov models.
 
-- 前一單元：[KP10 可變形樣板的三要素與公式](lec11-kp10-deformable-formulas.md)（Previous unit: the three elements and formulas of deformable templates）。
+- 前一單元：[KP07 互相關樣板匹配](lec11-kp07-cross-correlation.md)（Previous unit: cross-correlation template matching）。
 - 下一單元：第 12 週馬可夫模型（Next: Week 12, Markov models）。
 - 來源：[Template Matching §8.5](https://ndhuccc.github.io/CCC-LNS/PR_115/Ch08-template-matching/index.html#kp11)，讀取日期 2026-11-12（Source accessed 2026-11-12）。
 - 書目：Theodoridis and Koutroumbas, *Pattern Recognition*, 4th ed., 2008；見[參考資料](../references/README.md)（See the bibliography）。

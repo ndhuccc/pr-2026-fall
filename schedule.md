@@ -27,9 +27,9 @@
 | 10 | 11/09 | Feature Generation I (1) – 動機與線性表示（基底、投影、KLT／PCA、SVD） | [KP01 特徵生成動機](lectures/lec10-kp01-feature-generation-motivation.md) · [簡報](slides/lec10-kp01-feature-generation-motivation.jbd.json)；[KP02 基底、投影與重建](lectures/lec10-kp02-basis-projection.md) · [簡報](slides/lec10-kp02-basis-projection.jbd.json)；[KP03 主成分分析](lectures/lec10-kp03-pca-klt.md) · [簡報](slides/lec10-kp03-pca-klt.jbd.json)；[KP04 奇異值分解](lectures/lec10-kp04-svd.md) · [簡報](slides/lec10-kp04-svd.jbd.json) | KP01–KP04；HW01 截止 |
 | 10 | 11/09 | Feature Generation I (2) – 非負與非線性表示（NMF、流形、Kernel PCA） | [KP05 非負矩陣分解](lectures/lec10-kp05-nmf.md) · [簡報](slides/lec10-kp05-nmf.jbd.json)；[KP06 非線性降維與流形](lectures/lec10-kp06-manifold.md) · [簡報](slides/lec10-kp06-manifold.jbd.json)；[KP07 核主成分分析](lectures/lec10-kp07-kernel-pca.md) · [簡報](slides/lec10-kp07-kernel-pca.jbd.json) | KP05–KP07 |
 | 10 | 11/09 | Feature Generation I (3) – 圖方法（Laplacian Eigenmaps、LLE、ISOMAP） | [KP08 拉普拉斯特徵映射](lectures/lec10-kp08-laplacian-eigenmaps.md) · [簡報](slides/lec10-kp08-laplacian-eigenmaps.jbd.json)；[KP09 局部重建與圖距離](lectures/lec10-kp09-lle-isomap.md) · [簡報](slides/lec10-kp09-lle-isomap.jbd.json) | KP08–KP09 |
-| 11 | 11/16 | Template Matching (1) – Matching Techniques & Distance Measures(序列樣板匹配:動機、格網路徑與代價、Bellman 動態規劃、編輯距離) | [KP01 為什麼不能直接相減](lectures/lec11-kp01-motivation.md) · [簡報](slides/lec11-kp01-motivation.jbd.json)；[KP02 格網、路徑與代價](lectures/lec11-kp02-grid-path.md) · [簡報](slides/lec11-kp02-grid-path.jbd.json)；[KP03 Bellman 最適性原理與動態規劃](lectures/lec11-kp03-dp-bellman.md) · [簡報](slides/lec11-kp03-dp-bellman.jbd.json)；[KP04 編輯距離](lectures/lec11-kp04-edit-distance.md) · [簡報](slides/lec11-kp04-edit-distance.jbd.json) | KP01–KP04;合併原計畫第 11、12 週,共 11 個知識點分三段;KP01–KP06 為必學,KP07–KP11 為自主學習 |
+| 11 | 11/16 | Template Matching (1) – Matching Techniques & Distance Measures(序列樣板匹配:動機、格網路徑與代價、Bellman 動態規劃、編輯距離) | [KP01 為什麼不能直接相減](lectures/lec11-kp01-motivation.md) · [簡報](slides/lec11-kp01-motivation.jbd.json)；[KP02 格網、路徑與代價](lectures/lec11-kp02-grid-path.md) · [簡報](slides/lec11-kp02-grid-path.jbd.json)；[KP03 Bellman 最適性原理與動態規劃](lectures/lec11-kp03-dp-bellman.md) · [簡報](slides/lec11-kp03-dp-bellman.jbd.json)；[KP04 編輯距離](lectures/lec11-kp04-edit-distance.md) · [簡報](slides/lec11-kp04-edit-distance.jbd.json) | KP01–KP04;合併原計畫第 11、12 週,KP01–KP06 為必學,KP07–KP08 為自主學習 |
 | 11 | 11/16 | Template Matching (2) – Dynamic Time Warping(動態時間校正:語音辨識的問題設定與特徵、端點／全域／局部限制) | [KP05 DTW：語音的問題設定與特徵](lectures/lec11-kp05-dtw-setup.md) · [簡報](slides/lec11-kp05-dtw-setup.jbd.json)；[KP06 DTW 的限制條件](lectures/lec11-kp06-dtw-constraints.md) · [簡報](slides/lec11-kp06-dtw-constraints.jbd.json) | KP05–KP06 |
-| 11 | 11/16 | Template Matching (3) – Correlation, Deformable Templates & Retrieval(互相關與加速、可變形樣板、內容檢索與相關性回饋) | [KP07 互相關樣板匹配](lectures/lec11-kp07-cross-correlation.md){ .self-study } · [簡報](slides/lec11-kp07-cross-correlation.jbd.json){ .self-study }；[KP08 相關匹配的計算加速](lectures/lec11-kp08-correlation-speedup.md){ .self-study } · [簡報](slides/lec11-kp08-correlation-speedup.jbd.json){ .self-study }；[KP09 可變形樣板：內部與外部能量](lectures/lec11-kp09-deformable-energy.md){ .self-study } · [簡報](slides/lec11-kp09-deformable-energy.jbd.json){ .self-study }；[KP10 可變形樣板的三要素與公式](lectures/lec11-kp10-deformable-formulas.md){ .self-study } · [簡報](slides/lec11-kp10-deformable-formulas.jbd.json){ .self-study }；[KP11 內容檢索與相關性回饋](lectures/lec11-kp11-retrieval-feedback.md){ .self-study } · [簡報](slides/lec11-kp11-retrieval-feedback.jbd.json){ .self-study } | KP07–KP11;全部為自主學習 |
+| 11 | 11/16 | Template Matching (3) – Correlation & Retrieval(互相關樣板匹配、內容檢索與相關性回饋) | [KP07 互相關樣板匹配](lectures/lec11-kp07-cross-correlation.md){ .self-study } · [簡報](slides/lec11-kp07-cross-correlation.jbd.json){ .self-study }；[KP08 內容檢索與相關性回饋](lectures/lec11-kp08-retrieval-feedback.md){ .self-study } · [簡報](slides/lec11-kp08-retrieval-feedback.jbd.json){ .self-study } | KP07–KP08;全部為自主學習;原 KP08–KP10(相關匹配加速、可變形樣板)已移除,原 KP11 改為 KP08 |
 | 12 | 11/23 | Context-Dependent Classification (1) – Markov Models(情境相依分類:相鄰觀測相依、序列貝氏分類器、一階馬可夫鏈) | [KP01 相鄰觀測的相依](lectures/lec12-kp01-context.md) · [簡報](slides/lec12-kp01-context.jbd.json)；[KP02 序列的貝氏分類器](lectures/lec12-kp02-sequence-bayes.md) · [簡報](slides/lec12-kp02-sequence-bayes.jbd.json)；[KP03 一階馬可夫鏈](lectures/lec12-kp03-markov-chain.md) · [簡報](slides/lec12-kp03-markov-chain.jbd.json) | KP01–KP03;原第 13 週,提前一週;KP01–KP05 為必學,KP06–KP07 為自主學習 |
 | 12 | 11/23 | Context-Dependent Classification (1) – Viterbi Algorithm(Viterbi 演算法:動態規劃、手算實例) | [KP04 Viterbi 演算法](lectures/lec12-kp04-viterbi.md) · [簡報](slides/lec12-kp04-viterbi.jbd.json)；[KP05 Viterbi 手算實例](lectures/lec12-kp05-viterbi-example.md) · [簡報](slides/lec12-kp05-viterbi-example.jbd.json) | KP04–KP05 |
 | 12 | 11/23 | Context-Dependent Classification (1) – Channel Equalization(通道等化:符號間干擾、群集、狀態與有限狀態機) | [KP06 符號間干擾與群集](lectures/lec12-kp06-equalization-isi.md){ .self-study } · [簡報](slides/lec12-kp06-equalization-isi.jbd.json){ .self-study }；[KP07 狀態與有限狀態機](lectures/lec12-kp07-state-fsm.md){ .self-study } · [簡報](slides/lec12-kp07-state-fsm.jbd.json){ .self-study } | KP06–KP07;全部為自主學習 |
@@ -66,7 +66,7 @@
 
 ## 英文版簡報(English slides, week 11)
 
-第 11 週的 11 個 KP 各有英文原生簡報(不配音),內容與上表中文版簡報對應;目前只有簡報,尚無英文講義。
+第 11 週的 8 個 KP 各有英文原生簡報(不配音),內容與上表中文版簡報對應;目前只有簡報,尚無英文講義。
 
 - KP01 Why not subtract directly:[Slides](slides/lec11-kp01-motivation-en.jbd.json)
 - KP02 Grid, path and cost:[Slides](slides/lec11-kp02-grid-path-en.jbd.json)
@@ -75,10 +75,7 @@
 - KP05 DTW setup and features:[Slides](slides/lec11-kp05-dtw-setup-en.jbd.json)
 - KP06 DTW constraints:[Slides](slides/lec11-kp06-dtw-constraints-en.jbd.json)
 - KP07 Cross-correlation template matching (self-study):[Slides](slides/lec11-kp07-cross-correlation-en.jbd.json){ .self-study }
-- KP08 Speeding up correlation matching (self-study):[Slides](slides/lec11-kp08-correlation-speedup-en.jbd.json){ .self-study }
-- KP09 Energy trade-off of deformable templates (self-study):[Slides](slides/lec11-kp09-deformable-energy-en.jbd.json){ .self-study }
-- KP10 Formulas of deformable templates (self-study):[Slides](slides/lec11-kp10-deformable-formulas-en.jbd.json){ .self-study }
-- KP11 Content retrieval and relevance feedback (self-study):[Slides](slides/lec11-kp11-retrieval-feedback-en.jbd.json){ .self-study }
+- KP08 Content retrieval and relevance feedback (self-study):[Slides](slides/lec11-kp08-retrieval-feedback-en.jbd.json){ .self-study }
 
 ## 英文版簡報(English slides, week 12)
 
@@ -115,7 +112,6 @@
 - KP05 Monotonicity and graph methods:[Slides](slides/lec14-kp05-monotonicity-graph-en.jbd.json)
 - KP06 The cophenetic matrix and divisive methods:[Slides](slides/lec14-kp06-cophenetic-divisive-en.jbd.json)
 - KP07 Choosing the cut level:[Slides](slides/lec14-kp07-cut-level-en.jbd.json)
-- KP08 Hierarchical clustering for large data (self-study):[Slides](slides/lec14-kp08-large-data-hierarchical-en.jbd.json){ .self-study }
 
 ## 英文版簡報(English slides, week 15)
 
@@ -140,8 +136,6 @@
 - KP05 Nonnegative matrix factorization:[Slides](slides/lec10-kp05-nmf-en.jbd.json)
 - KP06 Nonlinear dimensionality reduction and manifolds:[Slides](slides/lec10-kp06-manifold-en.jbd.json)
 - KP07 Kernel principal component analysis:[Slides](slides/lec10-kp07-kernel-pca-en.jbd.json)
-- KP08 Laplacian Eigenmaps:[Slides](slides/lec10-kp08-laplacian-eigenmaps-en.jbd.json)
-- KP09 Local reconstruction and graph distances: LLE / ISOMAP:[Slides](slides/lec10-kp09-lle-isomap-en.jbd.json)
 
 ## 英文版教材(English materials, weeks 5–6)
 
@@ -155,9 +149,6 @@
 - KP05 Constructive Methods: Growing a Network from Training Points:[Lecture](lectures/en/lec05-kp05-constructive-methods.md) · [Slides](slides/lec05-kp05-constructive-methods-en.jbd.json)
 - KP06 From the Step to the Gradient of Backpropagation:[Lecture](lectures/en/lec05-kp06-backprop-gradient.md) · [Slides](slides/lec05-kp06-backprop-gradient-en.jbd.json)
 - KP07 The Backpropagation Algorithm:[Lecture](lectures/en/lec05-kp07-backprop-algorithm.md) · [Slides](slides/lec05-kp07-backprop-algorithm-en.jbd.json)
-- KP08 Speeding Up Backpropagation (self-study):[Lecture](lectures/en/lec05-kp08-backprop-speedups.md){ .self-study } · [Slides](slides/lec05-kp08-backprop-speedups-en.jbd.json){ .self-study }
-- KP09 Choosing the Cost Function (self-study):[Lecture](lectures/en/lec05-kp09-cost-functions.md){ .self-study } · [Slides](slides/lec05-kp09-cost-functions-en.jbd.json){ .self-study }
-- KP10 Network size, generalization and early stopping (self-study):[Lecture](lectures/en/lec05-kp10-network-size.md){ .self-study } · [Slides](slides/lec05-kp10-network-size-en.jbd.json){ .self-study }
 - KP11 Pruning, regularization and reported simulations (self-study):[Lecture](lectures/en/lec05-kp11-pruning-regularization.md){ .self-study } · [Slides](slides/lec05-kp11-pruning-regularization-en.jbd.json){ .self-study }
 - KP12 Weight sharing and transformation invariance (self-study):[Lecture](lectures/en/lec05-kp12-weight-sharing.md){ .self-study } · [Slides](slides/lec05-kp12-weight-sharing-en.jbd.json){ .self-study }
 - KP13 Generalized Linear Classifiers:[Lecture](lectures/en/lec05-kp13-generalized-linear.md) · [Slides](slides/lec05-kp13-generalized-linear-en.jbd.json)
@@ -186,9 +177,6 @@
 - KP05 Neuron and Pocket Algorithm:[Slides](slides/lec03-kp05-neuron-pocket-en.jbd.json)
 - KP06 Kesler Construction:[Slides](slides/lec03-kp06-kesler-en.jbd.json)
 - KP07 Least Squares and Orthogonal Projection:[Slides](slides/lec03-kp07-mse-projection-en.jbd.json)
-- KP08 LMS Algorithm:[Slides](slides/lec03-kp08-lms-en.jbd.json)
-- KP09 Least-Squares Solution:[Slides](slides/lec03-kp09-least-squares-en.jbd.json)
-- KP10 Conditional Mean and Best Prediction (self-study):[Slides](slides/lec03-kp10-conditional-mean-en.jbd.json){ .self-study }
 - KP11 Conditional Mean and Posterior Probability (self-study):[Slides](slides/lec03-kp11-mse-posterior-en.jbd.json){ .self-study }
 - KP12 Bias and Variance (self-study):[Slides](slides/lec03-kp12-bias-variance-en.jbd.json){ .self-study }
 - KP12 Bias and Variance, basic version (self-study, no voiceover):[Slides](slides/lec03-kp12-bias-variance-basic-en.jbd.json){ .self-study }

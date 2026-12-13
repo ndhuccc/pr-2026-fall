@@ -326,12 +326,12 @@ Equality holds only when $t$ is a constant multiple of $r$.
 
 ## 銜接與來源（Connections and sources）
 
-下一講介紹四種不逐點計算的加速法。
+下一講介紹內容檢索與相關性回饋。
 
-The next lecture introduces four ways to speed up the computation without going point by point.
+The next lecture introduces content retrieval and relevance feedback.
 
 - 前一單元：[KP06 DTW 的限制條件](lec11-kp06-dtw-constraints.md)（Previous unit: the constraints of DTW）。
-- 下一單元：[KP08 相關匹配的計算加速](lec11-kp08-correlation-speedup.md)（Next unit: speeding up correlation matching）。
+- 下一單元：[KP08 內容檢索與相關性回饋](lec11-kp08-retrieval-feedback.md)（Next unit: content retrieval and relevance feedback）。
 - 來源：[Template Matching §8.3](https://ndhuccc.github.io/CCC-LNS/PR_115/Ch08-template-matching/index.html#kp7)，讀取日期 2026-11-12（Source accessed 2026-11-12）。
 - 書目：Theodoridis and Koutroumbas, *Pattern Recognition*, 4th ed., 2008；見[參考資料](../references/README.md)（See the bibliography）。
 

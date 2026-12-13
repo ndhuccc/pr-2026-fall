@@ -5492,12 +5492,12 @@
     }
    },
    "id": "p12-b1",
-   "label": "KP11 Content retrieval and relevance feedback",
+   "label": "KP08 Content retrieval and relevance feedback",
    "order": 1
   }
  ],
  "metadata": {
-  "title": "Template matching KP11 illustrated",
+  "title": "Template matching KP08 illustrated",
   "createdAt": "2026-01-01T00:00:00.000Z",
   "updatedAt": "2026-01-01T00:00:00.000Z",
   "aspectRatio": "16:9"

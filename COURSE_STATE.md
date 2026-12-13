@@ -53,6 +53,8 @@
 
 ## 決策與異動紀錄
 
+- 2026-12-14（Asia/Taipei）— 依老師要求移除第 11 週 KP08–KP10（相關匹配加速、可變形樣板兩份）：講義 3 份、簡報 6 份（含 `-en`）、圖 6 張刪除；老師再要求把原 KP11（內容檢索與相關性回饋）改編號為 KP08：講義、簡報（含 `-en`）、2 張圖檔名改為 `lec11-kp08-retrieval-feedback*`，講義內文與簡報標籤的 KP11 改 KP08（講義來源網址的 `#kp11` 錨點是外部教材，未改）；`schedule.md` 第 11 週第三列為 KP07–KP08；KP07／KP08 前後單元連結互連。`build_docs.py` + `mkdocs build` 無 WARNING／ERROR，`sync_nav.py --strict` 通過。
+
 - 2026-12-07（Asia/Taipei）— 依老師授權，將 KP26 繁中簡報 `slides/lec05-kp26-imbalance.jbd.json` 換成新版 v2（來源：Google Drive `Works/PR115/w6/PR115-W06-KP26-imbalance-v2.jbd.json`，12,718,012 bytes，sha256 開頭 823E9EF0）。沿用原檔名與網址；其他 KP、英文版均未動。為通過 `check_slides.py`，照前例做最小修正：移除未使用的外層取景框 `frame-u01`（`scene-u01` 改為根場景，步驟不變），48 個 0 毫秒切換時間調為 180 毫秒；其餘內容與來源逐欄比對一致（重新序列化後檔案 12,673,478 bytes，sha256 開頭 181B3ABD）。本機 build_docs + mkdocs build 通過（僅既有的漫畫 REPORT 連結警告）。
 - 2026-12-07（Asia/Taipei）— 依老師授權，將第 6 週 KP13–KP26 共 14 份繁中簡報換成 12/07 上 Cardlet 看板 X7K6D9 的最新版（來源：Google Drive `Works/PR115/w6/`，KP26 取 `KP26 附件/` 內 12,508,250 bytes 版）。沿用既有檔名 `slides/lec05-kpNN-*.jbd.json`，網址與連結不變；英文版未動。為通過 `check_slides.py`，照 12/05 先例做最小修正：13 份移除未使用的外層取景框 `frame-u01`（子場景改為根場景，步驟不變；KP25 無此問題）；KP14/15/19/20/22/23/24/25 共 706 個過短切換時間（0 或 110 毫秒）調為 180 毫秒。KP13、KP25 的「疑似學號」警告為內嵌音檔與 base64 的雜湊片段，不是個資。本機 build_docs + mkdocs build 通過。
 
