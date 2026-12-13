@@ -45,9 +45,9 @@
 | 15 | 12/14 | Clustering (2) – Evaluation: Validity Tests & External Criteria(叢集效度:演算法會強加結構、外部／內部／相對準則、Monte Carlo 右尾檢定;成對計數與 Rand、Jaccard、FM、Hubert $\Gamma$) | [KP01 分群效度的檢定架構](lectures/lec15-kp01-validity-intro.md) · [簡報](slides/lec15-kp01-validity-intro.jbd.json)；[KP02 外部準則](lectures/lec15-kp02-external-indices.md) · [簡報](slides/lec15-kp02-external-indices.jbd.json) | KP01–KP02;原第 16 週,提前一週;KP01–KP06 為必學,KP07 為自主學習;原計畫的 Course Project Discussion 沒有講義 |
 | 15 | 12/14 | Clustering (2) – Internal & Relative Criteria(內部準則:CPCC、$\gamma$、$\tau$、單一分群的 $\Gamma$;相對準則:最寬平坦區間與膝點) | [KP03 內部準則](lectures/lec15-kp03-internal-indices.md) · [簡報](slides/lec15-kp03-internal-indices.jbd.json)；[KP04 相對準則](lectures/lec15-kp04-relative-criteria.md) · [簡報](slides/lec15-kp04-relative-criteria.jbd.json) | KP03–KP04 |
 | 15 | 12/14 | Clustering (2) – Indices for Hard Clustering(修正 Hubert、Dunn 與 MST 版、Davies–Bouldin、AIC／BIC／MDL) | [KP05 修正 Hubert 與 Dunn 指標](lectures/lec15-kp05-dunn-hubert.md) · [簡報](slides/lec15-kp05-dunn-hubert.jbd.json)；[KP06 DB 指標與資訊準則](lectures/lec15-kp06-db-information.md) · [簡報](slides/lec15-kp06-db-information.jbd.json) | KP05–KP06 |
-| 15 | 12/14 | Clustering (2) – Clustering Tendency(分群傾向:隨機／規則／叢集、取樣窗與邊界效應、MST、Hopkins、Cox–Lewis 檢定) | [KP07 分群傾向](lectures/lec15-kp07-clustering-tendency.md){ .self-study } · [簡報](slides/lec15-kp07-clustering-tendency.jbd.json){ .self-study } | KP07;自主學習 |
+| 15 | 12/14 | Clustering (2) – Clustering Tendency(分群傾向:隨機／規則／叢集、取樣窗與邊界效應、MST、Hopkins、Cox–Lewis 檢定) | [KP07 分群傾向](lectures/lec15-kp07-clustering-tendency.md){ .self-study } · [簡報](slides/lec15-kp07-clustering-tendency.jbd.json){ .self-study } | KP07;自主學習;HW02 發佈 |
 | 16 | 12/21 | 彈性週(期末複習與專題準備) | | 因第 11、12 週合併而空出;老師 2026-11-12 決定先標為彈性週 |
-| 17 | 12/28 | 期末考 / 期末專題發表 Final Exam / Project Presentation | | 期末考(學校期末評量 12/28–31) |
+| 17 | 12/28 | 期末考 / 期末專題發表 Final Exam / Project Presentation | | 期末考(學校期末評量 12/28–31);HW02 截止(12/31) |
 
 > 第 10 週簡報已更新為 reasoning-led-teaching-deck 2.4.1 重製審閱稿（KP01–KP09，中英文共 18 份）。KP01 已補「資料外洩」說明，KP01、KP02 已修正公式排版；最終教學稽核尚待完成。
 

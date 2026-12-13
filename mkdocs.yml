@@ -175,6 +175,7 @@ nav:
       - 作業繳交說明 Submission Guide: assignments/README.md
       - 請 AI agent 協助 AI Agent Prompt: assignments/ai-agent-prompt.md
       - "HW 01 — 手寫數字辨識:貝氏分類器與朴素貝氏分類器的比較": assignments/hw01/README.md
+      - "HW 02 — 手勢影像辨識:支持向量機 (SVM) 與 MLP 的比較 Hand Gesture Recognition: SVM vs. MLP": assignments/hw02/README.md
   - 專題 Projects: projects/README.md
   - 考試與測驗 Exams & Quizzes: exams/README.md
   - 實驗 Labs: labs/README.md
