@@ -280,7 +280,7 @@ The error for R1 is calculated below.
 R3 reverses the signs of the differences but has the same squared error.
 
 $$
-E_{mathrm{R1}}=(1-2)^2+(3-2)^2=1+1=2.
+E_{\mathrm{R1}}=(1-2)^2+(3-2)^2=1+1=2.
 $$
 
 四筆的誤差都為 $2$，總和為 $8$。
@@ -523,7 +523,7 @@ With only the mean, both readings are reconstructed as $2$.
 Its squared error equals that of R1, as calculated below.
 
 $$
-E_{mathrm{R3}}=(3-2)^2+(1-2)^2=1+1=2.
+E_{\mathrm{R3}}=(3-2)^2+(1-2)^2=1+1=2.
 $$
 
 **題 3 解題示範**：不能決定。
