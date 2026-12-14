@@ -43,15 +43,15 @@
 
     - **LDA**:所有類別共用同一個共變異數矩陣 $\Sigma$。判別邊界為**線性**。
 
-      *All classes share one covariance matrix $\Sigma$; the decision boundary is **linear**.*
+        *All classes share one covariance matrix $\Sigma$; the decision boundary is linear.*
 
     - **QDA**:每個類別各有共變異數矩陣 $\Sigma_i$。判別邊界為**一般二次**。
 
-      *Each class has its own covariance matrix $\Sigma_i$; the decision boundary is **general quadratic**.*
+        *Each class has its own covariance matrix $\Sigma_i$; the decision boundary is general quadratic.*
 
     - **高斯朴素貝氏(NB)**:假設 64 個像素彼此條件獨立,故 $\Sigma_i$ 是對角矩陣。判別邊界為**軸對齊二次**。
 
-      *Gaussian naive Bayes (NB): the 64 pixels are assumed conditionally independent, so $\Sigma_i$ is diagonal; the decision boundary is **axis-aligned quadratic**.*
+        *Gaussian naive Bayes (NB): the 64 pixels are assumed conditionally independent, so $\Sigma_i$ is diagonal; the decision boundary is axis-aligned quadratic.*
 
 - 手寫數字的像素在空間上高度相關,正好用來檢驗「獨立假設」的實際影響。
 
@@ -67,7 +67,7 @@
 
 **設定** 類別 $\omega_i$ 的先驗為 $P(\omega_i)$、均值為 $\mu_i$,且**每個類別各有自己的共變異數矩陣 $\Sigma_i$**(不同類別的 $\Sigma_i$ 互不相同)。
 
-*Setting. Class $\omega_i$ has prior $P(\omega_i)$ and mean $\mu_i$, and **every class has its own covariance matrix $\Sigma_i$** (the $\Sigma_i$ differ across classes).*
+*Setting. Class $\omega_i$ has prior $P(\omega_i)$ and mean $\mu_i$, and every class has its own covariance matrix $\Sigma_i$ (the $\Sigma_i$ differ across classes).*
 
 **任務 Task**
 
@@ -77,15 +77,15 @@
 
 2. 證明 $\delta_i(x)$ 對 $x$ 是**二次**函式,並指出該二次項如何由 $\Sigma_i$ 決定、為何不同類別各有 $\Sigma_i$ 會使判別邊界成為一般二次曲面。
 
-    *Show that $\delta_i(x)$ is **quadratic** in $x$, identify how the quadratic term is determined by $\Sigma_i$, and explain why class-specific $\Sigma_i$ make the decision boundary a general quadratic surface.*
+    *Show that $\delta_i(x)$ is quadratic in $x$, identify how the quadratic term is determined by $\Sigma_i$, and explain why class-specific $\Sigma_i$ make the decision boundary a general quadratic surface.*
 
 3. 分別令 $\Sigma_i=\Sigma$(所有類別共用同一個共變異數矩陣)與 $\Sigma_i$ 為**對角矩陣**時,判別函式會退化為哪一種形狀的函式?請各寫出退化後的判別函式,或說明哪些項會消失及其原因。
 
-    *Set $\Sigma_i=\Sigma$ (one shared covariance matrix) and, separately, let $\Sigma_i$ be **diagonal**. What shape does the discriminant reduce to in each case? Write the reduced discriminant, or explain which terms vanish and why.*
+    *Set $\Sigma_i=\Sigma$ (one shared covariance matrix) and, separately, let $\Sigma_i$ be diagonal. What shape does the discriminant reduce to in each case? Write the reduced discriminant, or explain which terms vanish and why.*
 
 **作答方式** 本題**以 Markdown 撰寫推導**即可,不需撰寫程式;數學式使用 `$...$`(行內)與 `$$...$$`(區塊),每一步附上理由(用了哪些假設、為何能消去常數)。請寫在 `hw01/report.md`。
 
-*How to answer. Write the derivation in **Markdown**; no code is needed. Use `$...$` (inline) and `$$...$$` (display) for math, and give a reason for every step (which assumption you used, why a constant can be dropped). Put it in `hw01/report.md`.*
+*How to answer. Write the derivation in Markdown; no code is needed. Use `$...$` (inline) and `$$...$$` (display) for math, and give a reason for every step (which assumption you used, why a constant can be dropped). Put it in `hw01/report.md`.*
 
 **輸出(報告) Output (report)** 完整的 Markdown 推導(設定、步驟、結論);不得只寫最終公式而略去中間步驟。
 
@@ -139,15 +139,15 @@ class GaussianNBScratch:
 
     - 三者的測試準確率與**混淆矩陣**;
 
-      *test accuracy and the **confusion matrix** of each of the three;*
+        *test accuracy and the confusion matrix of each of the three;*
 
     - QDA 的 `reg_param` 掃描(例如 $[0,10^{-6},10^{-4},\dots,1]$),畫出測試準確率對正則強度的關係;
 
-      *a `reg_param` sweep for QDA (e.g. $[0,10^{-6},10^{-4},\dots,1]$), plotting test accuracy against regularization strength;*
+        *a `reg_param` sweep for QDA (e.g. $[0,10^{-6},10^{-4},\dots,1]$), plotting test accuracy against regularization strength;*
 
     - 任選兩個特徵(例如兩個固定座標的像素值)組成 2 維資料,在此 2 維平面上重新訓練三個分類器,畫出它們的決策區域(三張圖或一張三格圖)。
 
-      *pick any two features (e.g. two fixed pixel coordinates) to form 2-D data, retrain the three classifiers in that plane, and plot their decision regions (three figures or one three-panel figure).*
+        *pick any two features (e.g. two fixed pixel coordinates) to form 2-D data, retrain the three classifiers in that plane, and plot their decision regions (three figures or one three-panel figure).*
 
 4. 在相同設定下,將你的 `GaussianNBScratch` 與 `sklearn.naive_bayes.GaussianNB` 互相比對。
 
@@ -191,15 +191,15 @@ class GaussianNBScratch:
 
 - **資料 Data**:`sklearn.datasets.load_digits`(scikit-learn 內建,**無須下載**)。
 
-    *`sklearn.datasets.load_digits` (built into scikit-learn; **no download needed**).*
+    *`sklearn.datasets.load_digits` (built into scikit-learn; no download needed).*
 
     - 1797 筆、每筆 8×8=64 維灰階、共 10 類(數字 0–9)。
 
-      *1797 samples, each an 8×8 = 64-dimensional grayscale image, 10 classes (digits 0–9).*
+        *1797 samples, each an 8×8 = 64-dimensional grayscale image, 10 classes (digits 0–9).*
 
     - 來源:UCI「Optical Recognition of Handwritten Digits」資料集,由 scikit-learn 以 BSD-3-Clause 授權內附。
 
-      *Source: the UCI "Optical Recognition of Handwritten Digits" dataset, bundled with scikit-learn under the BSD-3-Clause license.*
+        *Source: the UCI "Optical Recognition of Handwritten Digits" dataset, bundled with scikit-learn under the BSD-3-Clause license.*
 
 - **環境 Environment**:Python 3.9+;`numpy`、`matplotlib`、`scikit-learn`;CPU 即可,不需 GPU。
 
@@ -211,7 +211,7 @@ class GaussianNBScratch:
 
 - 題 4 談到 MNIST 時只做定性討論,**不需下載**任何額外資料集。
 
-    *Task 4 mentions MNIST for qualitative discussion only; **do not download** any extra dataset.*
+    *Task 4 mentions MNIST for qualitative discussion only; do not download any extra dataset.*
 
 ## 操作指引 Workflow
 
@@ -225,7 +225,7 @@ class GaussianNBScratch:
 
 3. 依題 1 → 題 2 → 題 3 → 題 4 的順序完成;把每題的核心邏輯寫在**短而清楚的函式**內。
 
-    *Work through Task 1 → 2 → 3 → 4 in order; put the core logic of each task in **short, clear functions**.*
+    *Work through Task 1 → 2 → 3 → 4 in order; put the core logic of each task in short, clear functions.*
 
 4. 執行 `python tools/check_structure.py`,確認沒有 FAIL(WARN 請自行判斷);若你的 Repo 沒有此工具,依[作業規範](../README.md)的檔案清單自我檢查。
 

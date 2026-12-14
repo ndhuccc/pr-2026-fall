@@ -22,7 +22,7 @@
 - Kaggle 連結 Links:
     - 加入競賽 Join:邀請連結不公開,請見 LabTube 作業說明或課堂／e 學苑公告。
 
-      *The invitation link is not published here; see the LabTube assignment page or the class / e-learning announcement.*
+        *The invitation link is not published here; see the LabTube assignment page or the class / e-learning announcement.*
 
     - 競賽首頁 Competition:[https://www.kaggle.com/competitions/idl115-hgr-2026](https://www.kaggle.com/competitions/idl115-hgr-2026)
     - 資料下載 Data:[https://www.kaggle.com/competitions/idl115-hgr-2026/data](https://www.kaggle.com/competitions/idl115-hgr-2026/data)
@@ -124,7 +124,7 @@
 
 **作答方式 How to answer** 以 Markdown 撰寫,數學式使用 `$...$` 與 `$$...$$`,每一步附理由。**不得只寫最終公式。**
 
-*Write in Markdown, use `$...$` and `$$...$$` for math, and give a reason for every step. **Do not give only the final formula.***
+*Write in Markdown, use `$...$` and `$$...$$` for math, and give a reason for every step. Do not give only the final formula.*
 
 **限制 Constraints** 需自行推導,不得直接抄錄教科書或套件文件。
 
@@ -142,11 +142,11 @@
 
 - 類別編號是 0–24 但**沒有 9**(共 24 類)。請先重新對應到 0–23 再訓練,預測時再對應回原編號,並在報告說明。
 
-    *Class labels run from 0 to 24 but **there is no 9** (24 classes). Remap them to 0–23 before training, map predictions back to the original labels, and explain this in the report.*
+    *Class labels run from 0 to 24 but there is no 9 (24 classes). Remap them to 0–23 before training, map predictions back to the original labels, and explain this in the report.*
 
 - 從有標籤資料以**分層抽樣 (stratified)** 切成 訓練/驗證/自留測試 = 70%/15%/15%,隨機種子固定 42;三組不得共用影像。
 
-    *Split the labeled data by **stratified sampling** into train/validation/held-out test = 70%/15%/15% with random seed 42; the three sets must not share images.*
+    *Split the labeled data by stratified sampling into train/validation/held-out test = 70%/15%/15% with random seed 42; the three sets must not share images.*
 
 - **輸出 Output** 各類別在三組中的筆數表;`hw02/figures/samples.png`(每類至少 4 張樣本,標示類別名稱)。
 
@@ -154,7 +154,7 @@
 
 **限制 Constraints** MLP 與 SVM 必須使用**完全相同**的分割與前處理(例如都除以 255;若 SVM 另做標準化,需說明並檢查對 MLP 是否也採用)。縮放參數只能由訓練集估計。
 
-*The MLP and the SVM must use **exactly the same** split and preprocessing (e.g. both divide by 255; if the SVM also standardizes, say so and check whether the MLP uses it too). Scaling parameters may be estimated from the training set only.*
+*The MLP and the SVM must use exactly the same split and preprocessing (e.g. both divide by 255; if the SVM also standardizes, say so and check whether the MLP uses it too). Scaling parameters may be estimated from the training set only.*
 
 ### 題 3:訓練 MLP 與 SVM Task 3: Train the MLP and the SVM(`code/models.py`、`code/train.py`)
 
@@ -166,19 +166,19 @@
 
 2. **SVM**:使用 `sklearn.svm.SVC`(或 `LinearSVC`)訓練下列設定,僅以**驗證集**挑選超參數:
 
-    *Train the settings below with `sklearn.svm.SVC` (or `LinearSVC`), choosing hyperparameters on the **validation set** only:*
+    *Train the settings below with `sklearn.svm.SVC` (or `LinearSVC`), choosing hyperparameters on the validation set only:*
 
     - 線性核,掃描 $C$;
 
-      *linear kernel, sweeping $C$;*
+        *linear kernel, sweeping $C$;*
 
     - RBF 核,掃描 $C$ 與 $\gamma$(至少 $4\times4$ 格);
 
-      *RBF kernel, sweeping $C$ and $\gamma$ (at least a $4\times4$ grid);*
+        *RBF kernel, sweeping $C$ and $\gamma$ (at least a $4\times4$ grid);*
 
     - 說明多類別策略(`SVC` 內部為一對一),及其對訓練的二元問題個數的影響(24 類時為幾個?)。
 
-      *explain the multi-class strategy (`SVC` uses one-vs-one internally) and how many binary problems it trains with 24 classes.*
+        *explain the multi-class strategy (`SVC` uses one-vs-one internally) and how many binary problems it trains with 24 classes.*
 
 3. 報告各模型在驗證集與自留測試集的準確率(MLP 為 3 個種子的平均與標準差)、訓練時間、預測時間,及硬體資訊。
 
@@ -198,7 +198,7 @@
 
 1. **混淆矩陣 Confusion matrices**:兩個模型的自留測試混淆矩陣,使用**相同色階**並排顯示 `confusion_matrices.png`。
 
-    *Held-out test confusion matrices of both models, shown side by side in `confusion_matrices.png` with the **same color scale**.*
+    *Held-out test confusion matrices of both models, shown side by side in `confusion_matrices.png` with the same color scale.*
 
 2. **模型大小對照 Model size**:MLP 的總參數數 vs. SVM 的支持向量數(及支持向量佔訓練集的比例),討論兩者「容量」的含義與預測成本。
 
@@ -210,7 +210,7 @@
 
 4. **平移測試 Shift test**:對自留測試影像向上下左右各平移 1、2、3 像素(**補 0,不可換行繞回**),**不重新訓練**,評估兩個模型的準確率,畫出 `shift_robustness.png`。
 
-    *Shift the held-out test images up, down, left and right by 1, 2 and 3 pixels (**pad with 0; do not wrap around**), **without retraining**, evaluate both models, and plot `shift_robustness.png`.*
+    *Shift the held-out test images up, down, left and right by 1, 2 and 3 pixels (pad with 0; do not wrap around), without retraining, evaluate both models, and plot `shift_robustness.png`.*
 
 **限制 Constraints** 兩個模型使用相同的分割、前處理與訓練預算規則(例如同一份驗證集用於選超參數);比較時需說明哪些因素未控制(如訓練預算、參數量)。
 
@@ -234,25 +234,25 @@
 
     - SVM 與 MLP 何者在自留測試較高?差距是否大於 MLP 三個種子的標準差?
 
-      *Which is higher on the held-out test set, SVM or MLP? Is the gap larger than the MLP's standard deviation over three seeds?*
+        *Which is higher on the held-out test set, SVM or MLP? Is the gap larger than the MLP's standard deviation over three seeds?*
 
     - RBF 核與線性核的差距說明了這份資料的什麼性質?
 
-      *What does the gap between the RBF and linear kernels tell you about this data?*
+        *What does the gap between the RBF and linear kernels tell you about this data?*
 
     - 兩種模型在平移測試的表現如何?為何?若要改善,你會怎麼做(只需定性說明)?
 
-      *How do the two models do on the shift test, and why? What would you do to improve them (a qualitative answer is enough)?*
+        *How do the two models do on the shift test, and why? What would you do to improve them (a qualitative answer is enough)?*
 
     - 資料量增加時,兩者的訓練與預測成本如何變化?
 
-      *How do the training and prediction costs of the two models change as the amount of data grows?*
+        *How do the training and prediction costs of the two models change as the amount of data grows?*
 
 ## 資料與環境 Data & Environment
 
 - **資料來源 Source**:Kaggle 課程競賽 IDL115 Hand Gesture Recognition 2026([資料下載頁](https://www.kaggle.com/competitions/idl115-hgr-2026/data)),含 `train_data.csv`、`test_data.csv`、`SampleSubmission.csv`。需以個人 Kaggle 帳號加入競賽並同意規則;資料只限本課程作業使用。**請勿把原始資料集推送到 GitHub**(在 `.gitignore` 排除 `data/`),`code/README.md` 寫明下載方式與放置路徑。
 
-    *The Kaggle class competition IDL115 Hand Gesture Recognition 2026 ([data page](https://www.kaggle.com/competitions/idl115-hgr-2026/data)), with `train_data.csv`, `test_data.csv` and `SampleSubmission.csv`. Join with your personal Kaggle account and accept the rules; the data may be used for this course's assignments only. **Do not push the raw dataset to GitHub** (exclude `data/` in `.gitignore`); `code/README.md` must say how to download it and where to put it.*
+    *The Kaggle class competition IDL115 Hand Gesture Recognition 2026 ([data page](https://www.kaggle.com/competitions/idl115-hgr-2026/data)), with `train_data.csv`, `test_data.csv` and `SampleSubmission.csv`. Join with your personal Kaggle account and accept the rules; the data may be used for this course's assignments only. Do not push the raw dataset to GitHub (exclude `data/` in `.gitignore`); `code/README.md` must say how to download it and where to put it.*
 
 - **環境 Environment**:Python 3.9+、NumPy、Matplotlib、scikit-learn(SVM 與指標);MLP 可用 PyTorch 或 scikit-learn,擇一並註明。`hw02/requirements.txt` 明列實際使用版本。
 
@@ -274,7 +274,7 @@
 
 2. 用課程提供的邀請連結(見 LabTube 作業說明或課堂／e 學苑公告)加入 Kaggle 競賽並同意規則;**立刻把 Team Name 改成學號**;到 Data 分頁下載資料到 `hw02/data/`(不要 commit)。
 
-    *Join the Kaggle competition with the invitation link provided by the course (see the LabTube assignment page or the class / e-learning announcement) and accept the rules; **change your Team Name to your student ID right away**; download the data from the Data page into `hw02/data/` (do not commit it).*
+    *Join the Kaggle competition with the invitation link provided by the course (see the LabTube assignment page or the class / e-learning announcement) and accept the rules; change your Team Name to your student ID right away; download the data from the Data page into `hw02/data/` (do not commit it).*
 
 3. 先完成題 1 的推導,再寫 `data.py` 完成分割並產生 `samples.png`。
 
