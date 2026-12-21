@@ -42,12 +42,11 @@
 
 ## 播放器下載
 
-網站的投影片下載頁附 JianBauDau 播放器(Windows 執行檔)的下載連結:
+投影片下載頁會自動連到 JianBauDau 播放器最新正式版的 Windows 免安裝版與安裝版。
+也可從 [GitHub 的 JianBauDau Player 發行頁](https://github.com/ndhuccc/IDL115/releases?q=JianBauDau+Player) 的 Assets 手動選擇：
 
-- [1.0.12 免安裝版](https://github.com/ndhuccc/IDL115/releases/download/player-v1.0.12/JianBauDau-Player-1.0.12.exe)
-- [1.0.12 安裝版](https://github.com/ndhuccc/IDL115/releases/download/player-v1.0.12/JianBauDau-Player-Setup-1.0.12.exe)
-
-換新版時,同步修改 `scripts/build_docs.py` 的 `PLAYER_URL`、`PLAYER_SETUP_URL` 與下載頁顯示版本。
+- 免安裝版：`JianBauDau-Player-<版號>.exe`
+- 安裝版：`JianBauDau-Player-Setup-<版號>.exe`
 
 ## 老師的流程
 

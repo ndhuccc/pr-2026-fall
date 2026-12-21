@@ -164,9 +164,7 @@ SLIDE_FORMATS = {
 }
 
 
-# JianBauDau 播放器(Windows 執行檔)的下載位置。換版時同步更新兩個連結與顯示版本。
-PLAYER_URL = "https://github.com/ndhuccc/IDL115/releases/download/player-v1.0.12/JianBauDau-Player-1.0.12.exe"
-PLAYER_SETUP_URL = "https://github.com/ndhuccc/IDL115/releases/download/player-v1.0.12/JianBauDau-Player-Setup-1.0.12.exe"
+PLAYER_RELEASES_URL = "https://github.com/ndhuccc/IDL115/releases?q=JianBauDau+Player"
 
 
 SLIDE_SHORT = {"jbd.json": "JianBauDau", "pptx": "PowerPoint", "pdf": "PDF", "html": "HTML"}
@@ -396,11 +394,17 @@ def write_slides_index(stage: Path, generated: frozenset[str] | set[str] = froze
              "有後綴的(例如 `lec02-parameter-estimation`)是補充或自主學習教材。",
              "", '<span class="self-study">紫色字</span> = 自主學習的知識點(其餘為課堂講授)。', ""]
     if has_json:  # 有 JBD 檔可下載時,一併提供播放器
+        player_script = Path("assets/player-downloads.js")
+        staged_script = stage / "slides" / player_script
+        staged_script.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(base / player_script, staged_script)
         lines += ["## JianBauDau 播放器", "",
-                  f"- [下載 JianBauDau 播放器 1.0.12(Windows 免安裝版,.exe)]({PLAYER_URL})",
-                  f"- [下載 JianBauDau 播放器 1.0.12(Windows 安裝版,.exe)]({PLAYER_SETUP_URL})",
+                  f"- [Windows 免安裝版]({PLAYER_RELEASES_URL}){{ #jianbaudau-player-portable }}",
+                  f"- [Windows 安裝版]({PLAYER_RELEASES_URL}){{ #jianbaudau-player-setup }}",
+                  "- 若開啟 GitHub 發行頁，請在 Assets 選擇對應的 `.exe`。檔名含 `-Setup-` 的是安裝版。",
                   "- 開啟方式:執行播放器後按 Ctrl+O 選擇 `.jbd.json` 檔,或把檔案拖進視窗。",
-                  "- 第一次執行時 Windows 可能出現安全性提示,請確認下載來源是本頁連結。", ""]
+                  "- 第一次執行時 Windows 可能出現安全性提示,請確認下載來源是本頁連結。", "",
+                  f'<script defer src="{player_script.as_posix()}"></script>', ""]
     if not weeks and not others:
         lines.append("目前尚無投影片。")
     if weeks:
@@ -447,7 +451,7 @@ def write_slides_index(stage: Path, generated: frozenset[str] | set[str] = froze
     dest = stage / "slides" / "README.md"
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text("\n".join(lines) + "\n", encoding="utf-8")
-    return 1
+    return 2 if has_json else 1
 
 
 def rewrite_links(stage: Path) -> None:

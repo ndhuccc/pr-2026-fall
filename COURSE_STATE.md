@@ -53,6 +53,8 @@
 
 ## 決策與異動紀錄
 
+- 2026-12-22（Asia/Taipei）— 投影片下載頁改用公開 Releases API 查詢 `ndhuccc/IDL115` 最新正式 Player 版本，同時核對兩個 Windows 資產，必要時可從 GitHub 發行頁手動下載。播放器換版時，課程網站無須重新部署。
+
 - 2026-12-22（Asia/Taipei）— 投影片下載頁及格式說明的 Windows 免安裝版與安裝版連結更新為 JianBauDau Player 1.0.12，資產來自 `ndhuccc/IDL115` 的正式版本 `player-v1.0.12`。
 
 - 2026-12-14（Asia/Taipei）— 依老師要求提交第 10 週 KP01 講義的公式更正（`E_{mathrm{R1}}`、`E_{mathrm{R3}}` 補上反斜線為 `\mathrm`）。
