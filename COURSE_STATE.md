@@ -53,6 +53,8 @@
 
 ## 決策與異動紀錄
 
+- 2026-12-22（Asia/Taipei）— 投影片下載頁及格式說明的 Windows 免安裝版與安裝版連結更新為 JianBauDau Player 1.0.12，資產來自 `ndhuccc/IDL115` 的正式版本 `player-v1.0.12`。
+
 - 2026-12-14（Asia/Taipei）— 依老師要求提交第 10 週 KP01 講義的公式更正（`E_{mathrm{R1}}`、`E_{mathrm{R3}}` 補上反斜線為 `\mathrm`）。
 
 - 2026-12-14（Asia/Taipei）— 依老師要求移除第 11 週 KP08–KP10（相關匹配加速、可變形樣板兩份）：講義 3 份、簡報 6 份（含 `-en`）、圖 6 張刪除；老師再要求把原 KP11（內容檢索與相關性回饋）改編號為 KP08：講義、簡報（含 `-en`）、2 張圖檔名改為 `lec11-kp08-retrieval-feedback*`，講義內文與簡報標籤的 KP11 改 KP08（講義來源網址的 `#kp11` 錨點是外部教材，未改）；`schedule.md` 第 11 週第三列為 KP07–KP08；KP07／KP08 前後單元連結互連。`build_docs.py` + `mkdocs build` 無 WARNING／ERROR，`sync_nav.py --strict` 通過。
