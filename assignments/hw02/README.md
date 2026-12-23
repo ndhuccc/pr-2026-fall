@@ -87,9 +87,9 @@
 
 ## 題目 Tasks
 
-> **不按題目分配個別分數 (no per-task points)。** 題 1 主要對應「推導正確性」;題 2–5 對應「實驗與圖表」;程式、設定、執行說明與提交紀錄對應「重現性」。統一依下方 Rubric 評分。
+> **不按題目分配個別分數 (no per-task points)。** 題 1–5 對應「實驗與圖表」(題 1 的推導與參數數計算併入此項);Kaggle 準確率對應「準確率」;程式、設定、執行說明與提交紀錄對應「重現性」。統一依下方 Rubric 評分。
 >
-> *Task 1 mainly maps to "correctness of analysis"; Tasks 2–5 map to "experiments & figures"; code, settings, run instructions and commit history map to "reproducibility". Everything is graded with the rubric below.*
+> *Tasks 1–5 map to "experiments & figures" (the derivation and parameter counts of Task 1 are part of this criterion); the Kaggle accuracy maps to "accuracy"; code, settings, run instructions and commit history map to "reproducibility". Everything is graded with the rubric below.*
 
 ### 題 1:推導軟間隔 SVM 的對偶問題 Task 1: Derive the Dual of the Soft-Margin SVM(`report.md` §2)
 
@@ -320,18 +320,39 @@
 
 ## 評分標準(Rubric)Grading Rubric
 
-> 本作業「推導正確性」指題 1:軟間隔 SVM 對偶問題的推導、KKT 條件與支持向量的說明、$C$ 與 $\gamma$ 的影響,以及 MLP 逐層參數數的計算。
+> 本作業以「準確率」取代一般作業的「推導正確性」。題 1(軟間隔 SVM 對偶問題的推導、KKT 條件與支持向量的說明、$C$ 與 $\gamma$ 的影響,以及 MLP 逐層參數數的計算)併入「實驗與圖表」一併檢視。
 >
-> *In this assignment, "correctness of analysis" means Task 1: the derivation of the soft-margin SVM dual, the explanation of the KKT conditions and support vectors, the effects of $C$ and $\gamma$, and the per-layer MLP parameter counts.*
+> *This assignment uses "accuracy" in place of the usual "correctness of analysis". Task 1 (the derivation of the soft-margin SVM dual, the explanation of the KKT conditions and support vectors, the effects of $C$ and $\gamma$, and the per-layer MLP parameter counts) is reviewed as part of "experiments & figures".*
 
-本課程每份作業一律使用固定的三個面向與點數(40/35/25),不得依題目自行改配分。推導正確性與實驗與圖表只能使用下表的三個固定分數。重現性滿分為 25,由兩項 0–1 的平均乘 25 四捨五入成 0–25 的整數。AI 評分與教師複核只閱讀繳交的程式碼、報告、圖表、檔案與 git 提交紀錄(commit log),不執行學生程式。重現性只看標籤 `hw02-submit` 指向的版本,以及該版本之前有改到 `hw02/` 的 commit。環境與追溯的要求同[作業總說明](../README.md) §4.2;提交紀錄的要求同 §4.3(多次、有意義的 commit,不要在最後一刻一次丟入全部內容)。有 AI 協助的 commit 仍須依[課綱的生成式 AI 使用政策](../../syllabus.md)記錄 `AI-Tool`、`AI-Prompt`、`AI-Reason`、`Human-Judgment`;這四欄是課程規定,不另計分。
+本作業的三個面向與點數為準確率 40、實驗與圖表 35、重現性 25,不得依題目自行改配分。實驗與圖表只能使用下表的三個固定分數。重現性滿分為 25,由兩項 0–1 的平均乘 25 四捨五入成 0–25 的整數。AI 評分與教師複核只閱讀繳交的程式碼、報告、圖表、檔案與 git 提交紀錄(commit log),不執行學生程式。重現性只看標籤 `hw02-submit` 指向的版本,以及該版本之前有改到 `hw02/` 的 commit。環境與追溯的要求同[作業總說明](../README.md) §4.2;提交紀錄的要求同 §4.3(多次、有意義的 commit,不要在最後一刻一次丟入全部內容)。有 AI 協助的 commit 仍須依[課綱的生成式 AI 使用政策](../../syllabus.md)記錄 `AI-Tool`、`AI-Prompt`、`AI-Reason`、`Human-Judgment`;這四欄是課程規定,不另計分。
 
-*Every assignment uses the same three criteria and points (40/35/25); the points may not be changed per assignment. Correctness of analysis and Experiments & figures may only use the three fixed scores in the table. Reproducibility is out of 25: the average of two 0–1 items times 25, rounded to an integer in 0–25. AI grading and the instructor's review read only the submitted code, report, figures, files and git commit log; they do not run student code. Reproducibility looks only at the version the `hw02-submit` tag points to and the earlier commits that touched `hw02/`. The environment & traceability requirements follow §4.2 of the [submission guide](../README.md); commit history follows §4.3 (several meaningful commits, not everything dumped at the last minute). Commits with AI assistance must still record `AI-Tool`, `AI-Prompt`, `AI-Reason` and `Human-Judgment` per the [syllabus GenAI policy](../../syllabus.md); these four fields are a course rule and are not scored.*
+*This assignment has three criteria and points: accuracy 40, experiments & figures 35, reproducibility 25; the points may not be changed per task. Experiments & figures may only use the three fixed scores in the table. Reproducibility is out of 25: the average of two 0–1 items times 25, rounded to an integer in 0–25. AI grading and the instructor's review read only the submitted code, report, figures, files and git commit log; they do not run student code. Reproducibility looks only at the version the `hw02-submit` tag points to and the earlier commits that touched `hw02/`. The environment & traceability requirements follow §4.2 of the [submission guide](../README.md); commit history follows §4.3 (several meaningful commits, not everything dumped at the last minute). Commits with AI assistance must still record `AI-Tool`, `AI-Prompt`, `AI-Reason` and `Human-Judgment` per the [syllabus GenAI policy](../../syllabus.md); these four fields are a course rule and are not scored.*
 
 | 面向(配分) | 優 | 可 | 待加強 |
 |---|---|---|---|
-| 推導正確性(40) | **40**:題 1 由原始問題完整推導對偶問題,KKT 三種情形與支持向量說明正確,決策函數與 $b$ 的求法正確,$C$、$\gamma$ 的影響說明有理有據;MLP 逐層參數數計算式正確且與程式一致;每一步附理由。<br>*Excellent: Task 1 fully derives the dual from the primal; the three KKT cases and support vectors are explained correctly; the decision function and $b$ are correct; the effects of $C$ and $\gamma$ are well argued; the MLP per-layer counts are correct and match the program; every step has a reason.* | **28**:推導大致正確但有缺步或符號前後不一致;或缺 KKT/超參數說明、參數數與程式核對。<br>*Adequate: the derivation is mostly right but has gaps or inconsistent notation, or the KKT/hyperparameter explanation or the parameter-count check against the program is missing.* | **10**:只列最終公式未推導,或推導有明顯錯誤、參數數有多處關鍵錯誤。<br>*Needs work: only the final formula without derivation, clear errors in the derivation, or several key mistakes in the parameter counts.* |
 | 實驗與圖表(35) | **35**:MLP(多種子)與 SVM(線性與 RBF)皆完成;只用驗證集選超參數;混淆矩陣(同色階)、SVM 網格熱圖、模型大小對照、資料量曲線、平移測試、Kaggle 結果與錯誤分析齊全,標示清楚,討論引用具體數據。<br>*Excellent: the MLP (multiple seeds) and the SVM (linear and RBF) are both done; hyperparameters are chosen on the validation set only; the confusion matrices (same color scale), SVM grid heatmap, model-size comparison, training-size curve, shift test, Kaggle result and error analysis are all present, clearly labeled, and the discussion cites specific data.* | **25**:主要結果與圖存在,但缺一項輔助比較(如資料量曲線、平移測試、多種子)或必要標示,或部分解釋未連結數據。<br>*Adequate: the main results and figures exist but one supporting comparison (e.g. the training-size curve, shift test or multiple seeds) or required labeling is missing, or some explanations are not tied to data.* | **10**:主要實驗或重要圖表顯著缺漏、比較條件不公平(例如用測試集選超參數),或解釋與數據明顯矛盾。<br>*Needs work: main experiments or important figures are clearly missing, the comparison is unfair (e.g. hyperparameters chosen on the test set), or the explanation contradicts the data.* |
+
+### 準確率(40,分級計分)(Accuracy: 40 points, banded scoring)
+
+依你在 Kaggle 排行榜上的準確率(百分制)分五級給分:
+
+Your score is determined by your accuracy (in percent) on the Kaggle leaderboard, in five bands:
+
+| 準確率 Accuracy | 得分 Points |
+|---|---|
+| (90, 100] | **40** |
+| (80, 90] | **32** |
+| (70, 80] | **24** |
+| (60, 70] | **16** |
+| [0, 60] | **8** |
+
+- 截止前以 Public score 暫評;Private score 公布後,以 Private score 為準重新核算。
+
+    Before the deadline the Public score is used for provisional grading; once the Private score is published, the score is recalculated with the Private score.
+
+- 隊名須為學號,並在報告與 LabTube 附上提交截圖(要看得到隊名與 score);完全沒有提交 Kaggle 結果,此面向為 0。
+
+    The team name must be your student ID, and the submission screenshot (team name and score visible) must be attached in the report and on LabTube; with no Kaggle submission at all, this criterion scores 0.
 
 ### 重現性(25,比例計分)Reproducibility (25, proportional)
 
