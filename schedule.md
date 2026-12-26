@@ -47,7 +47,7 @@
 | 15 | 12/14 | Clustering (2) – Indices for Hard Clustering(修正 Hubert、Dunn 與 MST 版、Davies–Bouldin、AIC／BIC／MDL) | [KP05 修正 Hubert 與 Dunn 指標](lectures/lec15-kp05-dunn-hubert.md) · [簡報](slides/lec15-kp05-dunn-hubert.jbd.json)；[KP06 DB 指標與資訊準則](lectures/lec15-kp06-db-information.md) · [簡報](slides/lec15-kp06-db-information.jbd.json) | KP05–KP06 |
 | 15 | 12/14 | Clustering (2) – Clustering Tendency(分群傾向:隨機／規則／叢集、取樣窗與邊界效應、MST、Hopkins、Cox–Lewis 檢定) | [KP07 分群傾向](lectures/lec15-kp07-clustering-tendency.md){ .self-study } · [簡報](slides/lec15-kp07-clustering-tendency.jbd.json){ .self-study } | KP07;自主學習;HW02 發佈 |
 | 16 | 12/21 | 彈性週(期末複習與專題準備) | | 因第 11、12 週合併而空出;老師 2026-11-12 決定先標為彈性週 |
-| 17 | 12/28 | 期末考 / 期末專題發表 Final Exam / Project Presentation | | 期末考(學校期末評量 12/28–31);HW02 截止(12/31) |
+| 17 | 12/28 | 期末考 Final Exam | [考試範圍](exams/scope-final.md) | 期末考(學校期末評量 12/28–31);HW02 截止(12/31)。[HW03 個人專題](projects/README.md) 繳交期限及是否另有現場發表依教師公告。 |
 
 > 第 10 週簡報已更新為 reasoning-led-teaching-deck 2.4.1 重製審閱稿（KP01–KP09，中英文共 18 份）。KP01 已補「資料外洩」說明，KP01、KP02 已修正公式排版；最終教學稽核尚待完成。
 

@@ -39,7 +39,7 @@
 
 ## 授課進度
 
-各週主題與日期見 [`schedule.md`](schedule.md),本學期共 17 週。
+各週主題與日期見 [`schedule.md`](schedule.md),本學期共 17 週。2026-12-26 教師已公告 [期末考範圍](exams/scope-final.md) 與 [HW03 個人專題繳交規定](projects/README.md)；期末實際考試與專題要求依最新公告，上方學習目標不代表本次考試的完整範圍。
 
 ## 評分方式
 

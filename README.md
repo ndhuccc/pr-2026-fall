@@ -4,6 +4,8 @@
 
 課程網站:<https://ndhuccc.github.io/pr-2026-fall/>
 
+**期末公告（2026-12-26）**：[期末考範圍](exams/scope-final.md)｜[HW03 個人專題繳交說明](projects/README.md)。
+
 > 🤖 **老師使用 AI Agent 經營本課程?** 請先看 `START_HERE.md`,並把 `AGENTS.md` 交給您的 AI。
 
 ## 課程簡介
